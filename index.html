@@ -20,17 +20,17 @@
                     <i class="fa-solid fa-bars"></i>
                 </div>
             </nav>
-            <img src="media/download.jfif" alt="">
+            <img src="media/download.jfif" alt="" id="thumb">
             <h1>Tum Hi Anna</h1>
             <p>Jubin Nautiyal</p>
             <audio id="song">
-                <source src="media/tum.mpeg" type="audio/mpeg">
+                <source src="media/tum.mpeg" type="audio/mpeg" id="song-src">
             </audio>
             <input type="range" id="progress" value="0">
             <div class="controls">
-                <div><i class="fa-solid fa-backward"></i></div>
+                <div id="backward"><i class="fa-solid fa-backward" i></i></div>
                 <div onclick="playPause()"><i class="fa-solid fa-play" id="ctrlIcon"></i></div>
-                <div><i class="fa-solid fa-forward"></i></div>
+                <div id="forward"><i class="fa-solid fa-forward" ></i></div>
             </div>
         </div> 
     </div>
